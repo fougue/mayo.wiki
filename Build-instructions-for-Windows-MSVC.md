@@ -20,6 +20,8 @@ Then follow this procedure before building:
 1. Type:
 ```bat
 call "%OCCDIR%\env.bat"
+REM Warning: OpenCascade's env.bat overwrites QTDIR environment variable and sets another location
+set QTDIR="path_to_your_Qt_root_directory_here"
 set PATH="%QTDIR%\bin;%PATH%"
 cd %WORKDIR%
 git clone https://github.com/fougue/mayo.git
