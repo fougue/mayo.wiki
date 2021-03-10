@@ -1,0 +1,37 @@
+Mayo requires Qt5 and OpenCascade &#8805; 7.3.0
+
+Supported compilers are GCC &#8805; 9 and LLVM/Clang &#8805; 5
+
+Check you Debian-based system provides official packages at least for OpenCascade v7.3.0  
+| Debian OS               | Supported OpenCascade  |
+| ------------------------|------------------------|
+| Ubuntu Focal(20.04LTS)  | OpenCascade v7.3       |
+| Ubuntu Groovy(20.10)    | OpenCascade v7.4       |
+| Ubuntu Hirsute          | OpenCascade v7.5       |
+
+Install OpenCascade libraries :
+```
+sudo apt install libocct-data-exchange-dev libocct-draw-dev
+```
+
+Install Qt5 libraries :
+```
+sudo apt install qtbase5-dev libqt5svg5-dev
+```
+
+Get Mayo source code :
+```
+git clone https://github.com/fougue/mayo.git
+```
+
+Build Mayo out-of-source :
+```
+mkdir mayo-build && cd mayo-build
+qmake ../mayo CASCADE_INC_DIR=/usr/include/opencascade
+make -j2
+```
+
+Run Mayo
+```
+./mayo
+```
