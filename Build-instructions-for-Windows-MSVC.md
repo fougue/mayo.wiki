@@ -1,6 +1,6 @@
 Mayo requires Qt5 and OpenCascade &#8805; 7.3.0
 * [Qt installer](https://www.qt.io/download-qt-installer)
-* [OpenCascade Download Center](https://old.opencascade.com/content/latest-release)
+* [OpenCascade Download Center](https://dev.opencascade.org/release)
 
 To get Mayo source code from GitHub you will need [Git for Windows](https://gitforwindows.org)
 
