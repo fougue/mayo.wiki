@@ -33,7 +33,7 @@ qmake ../mayo CASCADE_INC_DIR=/usr/include/opencascade
 make -j2
 ```
 
-Run Mayo
+Run Mayo :
 ```
 ./mayo
 ```
