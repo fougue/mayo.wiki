@@ -8,6 +8,7 @@ Check your Debian-based system provides official packages at least for OpenCasca
 | Ubuntu Focal(20.04LTS)  | OpenCascade v7.3       |
 | Ubuntu Groovy(20.10)    | OpenCascade v7.4       |
 | Ubuntu Hirsute(21.04)   | OpenCascade v7.5       |
+| Ubuntu Impish(21.10)    | OpenCascade v7.5       |
 
 See https://repology.org/project/opencascade/versions for overview of available repositories.
 
