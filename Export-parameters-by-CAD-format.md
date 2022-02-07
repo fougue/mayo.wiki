@@ -1,6 +1,5 @@
 # STEP
 Long name of this format is _STEP(ISO 10303)_.<br>
-<br>
 Writting files of this format is provided by class `Mayo::IO::OccStepWriter`
 ## Schema
 | Key | Type | Default value |
@@ -96,7 +95,6 @@ Originating system attribute in STEP header<br>
 Description attribute in STEP header<br>
 # IGES
 Long name of this format is _IGES(ASME Y14.26M)_.<br>
-<br>
 Writting files of this format is provided by class `Mayo::IO::OccIgesWriter`
 ## BRep Mode
 | Key | Type | Default value |
@@ -140,7 +138,6 @@ List of enumerated values:
 
 # STL
 Long name of this format is _STL(STereo-Lithography)_.<br>
-<br>
 Writting files of this format is provided by class `Mayo::IO::OccStlWriter`
 ## Target Format
 | Key | Type | Default value |
@@ -155,7 +152,6 @@ List of enumerated values:
 
 # VRML
 Long name of this format is _VRML(ISO/CEI 14772-2)_.<br>
-<br>
 Writting files of this format is provided by class `Mayo::IO::OccVrmlWriter`
 ## Shape Representation
 | Key | Type | Default value |
@@ -171,7 +167,6 @@ List of enumerated values:
 
 # GLTF
 Long name of this format is _glTF(GL Transmission Format)_.<br>
-<br>
 Writting files of this format is provided by class `Mayo::IO::OccGltfWriter`
 ## Coordinates Converter
 | Key | Type | Default value |
@@ -274,7 +269,6 @@ May reduce binary data size thanks to smaller triangle indexes.
 Applicable only if option `Merge Faces` is on<br>
 # OBJ
 Long name of this format is _Wavefront OBJ_.<br>
-<br>
 Writting files of this format is provided by class `Mayo::IO::OccObjWriter`
 ## Coordinates Converter
 | Key | Type | Default value |
@@ -290,7 +284,6 @@ List of enumerated values:
 
 # AMF
 Long name of this format is _Additive manufacturing file format(ISO/ASTM 52915:2016)_.<br>
-<br>
 Writting files of this format is provided by class `Mayo::IO::GmioAmfWriter`
 ## 64bit Float Format
 | Key | Type | Default value |
@@ -331,7 +324,6 @@ Only applicable if option `Create ZIP Archive` is on<br>
 Use the ZIP64 format extensions.
 Only applicable if option `Create ZIP Archive` is on<br>
 # Image
-<br>
 Writting files of this format is provided by class `Mayo::IO::ImageWriter`
 ## Width
 | Key | Type | Default value |
