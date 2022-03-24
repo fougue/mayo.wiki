@@ -1,11 +1,11 @@
-  Formats |  Import   |  Export  | Notes
+  Format  |  Import   |  Export  | Notes
 ----------|-----------|----------|------------------------------
 STEP      |  &#10004; | &#10004; | AP203, 214, 242(some parts)
 IGES      |  &#10004; | &#10004; | v5.3
 BREP      |  &#10004; | &#10004; | OpenCascade native format
 DXF       |  &#10004; | &#10060; |
 OBJ       |  &#10004; | &#10004; | Import requires OpenCascade &#8805; v7.4.0<br>Export requires OpenCascade &#8805; v7.6.0
-glTF      |  &#10004; | &#10004; | Import requires OpenCascade &#8805; v7.4.0<br>Export requires OpenCascade &#8805; v7.5.0<br>Supports 1.0, 2.0 and GLB
+glTF      |  &#10004; | &#10004; | Supports 1.0, 2.0 and GLB<br>Import requires OpenCascade &#8805; v7.4.0<br>Export requires OpenCascade &#8805; v7.5.0
 VRML      |  &#10060; | &#10004; | v2.0 UTF8
 STL       |  &#10004; | &#10004; | ASCII/binary
 AMF       |  &#10060; | &#10004; | v1.2 Text/ZIP<br>Requires [gmio](https://github.com/fougue/gmio) &#8805; v0.4.0
