@@ -33,5 +33,5 @@ make -j2
 
 Run Mayo :
 ```
-./mayo
+./mayo.app/Contents/MacOS/mayo
 ```
