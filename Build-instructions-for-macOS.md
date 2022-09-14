@@ -24,9 +24,7 @@ Build Mayo out-of-source :
 ```
 mkdir mayo-build
 cd mayo-build
-CASCADE_CELLAR_DIR=`brew --cellar opencascade`
-CASCADE_VERSION=`brew info opencascade | grep -E --only-matching --max-count=1 "[0-9]\.[0-9]\.[0-9]"`
-CASCADE_BASE_DIR=$CASCADE_CELLAR_DIR/$CASCADE_VERSION
+CASCADE_BASE_DIR=`brew info opencascade | grep -E -i --only-matching --max-count=1 "^(/[a-z\.\-_0-9]+)+"`
 qmake ../mayo CASCADE_INC_DIR=$CASCADE_BASE_DIR/include/opencascade CASCADE_LIB_DIR=$CASCADE_BASE_DIR/lib
 make -j2
 ```
