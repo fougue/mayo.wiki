@@ -1,6 +1,6 @@
-Mayo requires Qt5 and OpenCascade ≥ 7.3.0
+Mayo requires Qt &#8805; 5.10 and OpenCascade &#8805; 7.3.0
 
-Supported compilers are GCC ≥ 9 and LLVM/Clang ≥ 5
+Supported compilers are GCC ≥ 9 and LLVM/Clang ≥ 6
 
 Check your macOS system provides official packages at least for OpenCascade v7.3.0
 
