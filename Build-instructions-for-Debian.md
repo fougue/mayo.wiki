@@ -1,6 +1,6 @@
 Mayo requires Qt &#8805; 5.10 and OpenCascade &#8805; 7.3.0
 
-Supported compilers are GCC &#8805; 9 and LLVM/Clang &#8805; 5
+Supported compilers are GCC &#8805; 9 and LLVM/Clang &#8805; 6
 
 Check your Debian-based system provides official packages at least for OpenCascade v7.3.0  
 | Debian OS               | Supported OpenCascade  |
