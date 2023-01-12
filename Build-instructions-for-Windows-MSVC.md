@@ -44,4 +44,4 @@ Run Mayo with `release\mayo.exe`
 qmake -t vcapp ..\mayo.pro
 ```
 This will create project `mayo.vcxproj` that you can open with Visual Studio to build and run Mayo.  
-Before executing Visual Studio make sure `%QTDIR%\bin` is in `PATH` and `%OCCDIR%\env.bat` was called.
+Before executing Visual Studio make sure `%QTDIR%\bin` is in `PATH` and `%OCCDIR%\env.bat` was called. Notice this is relevant for any IDE(eg QtCreator) and not limited to Visual Studio only.
