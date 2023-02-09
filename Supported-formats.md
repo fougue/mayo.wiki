@@ -6,7 +6,7 @@ BREP      |  &#10004; | &#10004; | OpenCascade native format
 DXF       |  &#10004; | &#10060; |
 OBJ       |  &#10004; | &#10004; | Import requires OpenCascade &#8805; v7.4.0<br>Export requires OpenCascade &#8805; v7.6.0
 glTF      |  &#10004; | &#10004; | Supports 1.0, 2.0 and GLB<br>Import requires OpenCascade &#8805; v7.4.0<br>Export requires OpenCascade &#8805; v7.5.0
-VRML      |  &#10060; | &#10004; | v2.0 UTF8
+VRML      |  &#10004; | &#10004; | v2.0 UTF8<br>Import requires OpenCascade &#8805; v7.7.0
 STL       |  &#10004; | &#10004; | ASCII/binary
 AMF       |  &#10060; | &#10004; | v1.2 Text/ZIP<br>Requires [gmio](https://github.com/fougue/gmio) &#8805; v0.4.0
 PLY       |  &#10004; | &#10004; | ASCII/binary(little and big endian)<br>Colors supported<br>Point clouds supported
