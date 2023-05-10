@@ -9,6 +9,9 @@ Check your Debian-based system provides official packages at least for OpenCasca
 | Ubuntu Groovy(20.10)    | OpenCascade v7.4       |
 | Ubuntu Hirsute(21.04)   | OpenCascade v7.5       |
 | Ubuntu Impish(21.10)    | OpenCascade v7.5       |
+| Ubuntu Jammy(22.04)     | OpenCascade v7.5       |
+| Ubuntu Kinetic(22.10)   | OpenCascade v7.6       |
+| Ubuntu Lunar(23.04)     | OpenCascade v7.6       |
 
 See https://repology.org/project/opencascade-occt/versions for an overview of available packages.
 
