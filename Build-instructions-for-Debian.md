@@ -10,7 +10,7 @@ Check your Debian-based system provides official packages at least for OpenCasca
 | Ubuntu Hirsute(21.04)   | OpenCascade v7.5       |
 | Ubuntu Impish(21.10)    | OpenCascade v7.5       |
 
-See https://repology.org/project/opencascade-occt/versions for an overview of available repositories.
+See https://repology.org/project/opencascade-occt/versions for an overview of available packages.
 
 Install OpenCascade libraries :
 ```
