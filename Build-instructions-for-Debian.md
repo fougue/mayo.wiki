@@ -25,6 +25,12 @@ Install Qt5 libraries :
 sudo apt install qtbase5-dev libqt5svg5-dev
 ```
 
+Install Assimp library(optional) :
+```
+sudo apt install libassimp-dev
+```
+
+
 Get Mayo source code :
 ```
 git clone https://github.com/fougue/mayo.git
@@ -35,7 +41,13 @@ Build Mayo out-of-source :
 mkdir mayo-build && cd mayo-build
 CASCADE_INC_DIR=`dpkg -L libocct-foundation-dev | grep -i "Standard_Version.hxx" | sed "s/\/Standard_Version.hxx//i"`
 CASCADE_LIB_DIR=`dpkg -L libocct-foundation-dev | grep -i "libTKernel.so" | sed "s/\/libTKernel.so//i"`
-qmake ../mayo CASCADE_INC_DIR=$CASCADE_INC_DIR CASCADE_LIB_DIR=$CASCADE_LIB_DIR
+ASSIMP_INC_DIR=`dpkg -L libassimp-dev | grep -i "version.h" | sed "s/\/version.h//i"`
+ASSIMP_LIB_DIR=`dpkg -L libassimp-dev | grep -i "libassimp.so" | sed "s/\/libassimp.so//i"`
+qmake ../mayo \
+      CASCADE_INC_DIR=$CASCADE_INC_DIR \
+      CASCADE_LIB_DIR=$CASCADE_LIB_DIR \
+      ASSIMP_INC_DIR=$ASSIMP_INC_DIR   \
+      ASSIMP_LIB_DIR=$ASSIMP_LIB_DIR
 make -j2
 ```
 
