@@ -1,4 +1,4 @@
-Mayo requires Qt &#8805; 5.10 and OpenCascade &#8805; 7.3.0
+Mayo requires Qt &#8805; 5.14 and OpenCascade &#8805; 7.3.0
 * [Qt installer](https://www.qt.io/download-qt-installer)
 * [OpenCascade Download Center](https://dev.opencascade.org/release)
 
