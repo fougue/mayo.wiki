@@ -1,4 +1,4 @@
-Mayo requires Qt &#8805; 5.10 and OpenCascade &#8805; 7.3.0
+Mayo requires Qt &#8805; 5.14 and OpenCascade &#8805; 7.3.0
 
 Supported compilers are GCC ≥ 9 and LLVM/Clang ≥ 6
 
