@@ -48,7 +48,7 @@ qmake ../mayo \
       CASCADE_LIB_DIR=$CASCADE_LIB_DIR \
       ASSIMP_INC_DIR=$ASSIMP_INC_DIR   \
       ASSIMP_LIB_DIR=$ASSIMP_LIB_DIR
-make -j2
+make -j`nproc`
 ```
 
 Run Mayo :
