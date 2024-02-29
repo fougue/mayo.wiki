@@ -1,57 +1,48 @@
-Mayo requires Qt &#8805; 5.14 and OpenCascade &#8805; 7.3.0
+## Dependencies
+The following tools are required:
+* git
+* cmake
+* C++ 17 compiler(GCC &#8805; 9 or LLVM/Clang &#8805; 6)
 
-Supported compilers are GCC &#8805; 9 and LLVM/Clang &#8805; 6
+The following libraries are required:
+* Qt &#8805; 5.14 
+Note: Qt5 and Qt6 are both supported
+* [OpenCascade](https://repology.org/project/opencascade-occt/versions) &#8805; 7.3.0  
 
-Check your Debian-based system provides official packages at least for OpenCascade v7.3.0  
-| Debian OS               | Supported OpenCascade  |
-| ------------------------|------------------------|
-| Ubuntu Focal(20.04LTS)  | OpenCascade v7.3       |
-| Ubuntu Groovy(20.10)    | OpenCascade v7.4       |
-| Ubuntu Hirsute(21.04)   | OpenCascade v7.5       |
-| Ubuntu Impish(21.10)    | OpenCascade v7.5       |
-| Ubuntu Jammy(22.04)     | OpenCascade v7.5       |
-| Ubuntu Kinetic(22.10)   | OpenCascade v7.6       |
-| Ubuntu Lunar(23.04)     | OpenCascade v7.6       |
+The following libraries are optional:
+* Assimp &#8805; 5.0  
+  Assimp provides support of more mesh formats in Mayo(eg FBX, Collada, 3MF, ...)  
 
-See https://repology.org/project/opencascade-occt/versions for an overview of available packages.
-
-Install OpenCascade libraries :
-```
-sudo apt install libocct-data-exchange-dev libocct-draw-dev
-```
-
-Install Qt5 libraries :
-```
-sudo apt install qtbase5-dev libqt5svg5-dev
-```
-
-Install Assimp library(optional) :
-```
-sudo apt install libassimp-dev
-```
-
-
-Get Mayo source code :
-```
+## Install dependencies
+### Debian(Ubuntu)
+````
+sudo apt update
+sudo apt install cmake git g++
+sudo apt install qtbase5-dev libqt5svg5-dev libxcb-cursor0
+sudo apt install libocct-data-exchange-dev libocct-draw-dev occt-misc libtbb2-dev libxi-dev
+sudo apt install libassimp-dev  # Optional
+````
+### Fedora
+````
+dnf update
+dnf install make cmake git gcc-c++
+dnf install qt5-qtbase qt5-qtsvg xcb-util-cursor
+dnf install opencascade-devel
+dnf install assimp assimp-devel  # Optional
+````
+### Arch Linux
+````
+pacman -Syu
+pacman -Sy make cmake git gcc
+pacman -Sy qt5-base qt5-svg xcb-util-cursor
+pacman -Sy opencascade libxi
+pacman -Sy assimp  # Optional
+````
+## Build & Run
+````
 git clone https://github.com/fougue/mayo.git
-```
-
-Build Mayo out-of-source :
-```
-mkdir mayo-build && cd mayo-build
-CASCADE_INC_DIR=`dpkg -L libocct-foundation-dev | grep -i "Standard_Version.hxx" | sed "s/\/Standard_Version.hxx//i"`
-CASCADE_LIB_DIR=`dpkg -L libocct-foundation-dev | grep -i "libTKernel.so" | sed "s/\/libTKernel.so//i"`
-ASSIMP_INC_DIR=`dpkg -L libassimp-dev | grep -i "version.h" | sed "s/\/version.h//i"`
-ASSIMP_LIB_DIR=`dpkg -L libassimp-dev | grep -i "libassimp.so" | sed "s/\/libassimp.so//i"`
-qmake ../mayo \
-      CASCADE_INC_DIR=$CASCADE_INC_DIR \
-      CASCADE_LIB_DIR=$CASCADE_LIB_DIR \
-      ASSIMP_INC_DIR=$ASSIMP_INC_DIR   \
-      ASSIMP_LIB_DIR=$ASSIMP_LIB_DIR
-make -j`nproc`
-```
-
-Run Mayo :
-```
+mkdir build-mayo && cd build-mayo
+cmake .. -DMayo_BuildPluginAssimp=ON
+cmake --build . --config Release
 ./mayo
-```
+````
