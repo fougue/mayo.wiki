@@ -1,45 +1,32 @@
-Mayo requires Qt &#8805; 5.14 and OpenCascade &#8805; 7.3.0
+## Dependencies
+The following tools are required:
+* git
+* cmake
+* C++ 17 compiler(GCC &#8805; 9 or LLVM/Clang &#8805; 6)
 
-Supported compilers are GCC ≥ 9 and LLVM/Clang ≥ 6
+The following libraries are required:
+* Qt &#8805; 5.14 
+Note: Qt5 and Qt6 are both supported
+* OpenCascade &#8805; 7.3.0  
 
-Check your macOS system provides official packages at least for OpenCascade v7.3.0
+The following libraries are optional:
+* Assimp &#8805; 5.0  
+  Assimp provides support of more mesh formats in Mayo(eg FBX, Collada, 3MF, ...)  
 
-Install OpenCascade libraries :
-```
-brew install opencascade
-```
-
-Install Qt5 libraries :
-```
+## Install dependencies
+````
+brew install cmake git
 brew install qt@5
 brew link qt@5 --force
-```
+brew install opencascade
+brew install assimp  # Optional
+````
 
-Install Assimp library(optional) :
-```
-brew install assimp
-```
-
-Get Mayo source code :
-```
+## Build & Run
+````
 git clone https://github.com/fougue/mayo.git
-```
-
-Build Mayo out-of-source :
-```
-mkdir mayo-build
-cd mayo-build
-CASCADE_BASE_DIR=`brew info opencascade | grep -E -i --only-matching --max-count=1 "^(/[a-z\.\-_0-9]+)+"`
-ASSIMP_BASE_DIR=`brew info assimp | grep -E -i --only-matching --max-count=1 "^(/[a-z\.\-_0-9]+)+"`
-qmake ../mayo \
-      CASCADE_INC_DIR=$CASCADE_BASE_DIR/include/opencascade \
-      CASCADE_LIB_DIR=$CASCADE_BASE_DIR/lib \
-      ASSIMP_INC_DIR=$ASSIMP_BASE_DIR/include/assimp \
-      ASSIMP_LIB_DIR=$ASSIMP_BASE_DIR/lib
-make -j2
-```
-
-Run Mayo :
-```
+mkdir build-mayo && cd build-mayo
+cmake .. -DMayo_BuildPluginAssimp=ON
+cmake --build . --config Release
 ./mayo.app/Contents/MacOS/mayo
-```
+````
