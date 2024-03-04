@@ -5,7 +5,7 @@ The following tools are required:
 * C++ 17 compiler(eg [Visual Studio](https://visualstudio.microsoft.com/fr/downloads))
 
 The following libraries are required:
-* [Qt](https://www.qt.io/download-qt-installer) &#8805; 5.14 
+* [Qt](https://www.qt.io/download-qt-installer) &#8805; 5.14  
 Note: Qt5 and Qt6 are both supported
 * [OpenCascade](https://dev.opencascade.org/release) &#8805; 7.3.0  
 
