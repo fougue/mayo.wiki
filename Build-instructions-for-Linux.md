@@ -5,7 +5,7 @@ The following tools are required:
 * C++ 17 compiler(GCC &#8805; 9 or LLVM/Clang &#8805; 6)
 
 The following libraries are required:
-* Qt &#8805; 5.14 
+* Qt &#8805; 5.14  
 Note: Qt5 and Qt6 are both supported
 * [OpenCascade](https://repology.org/project/opencascade-occt/versions) &#8805; 7.3.0  
 
