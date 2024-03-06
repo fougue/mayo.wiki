@@ -15,8 +15,7 @@ The following libraries are optional:
 
 ## Install dependencies
 ````
-brew install --cask cmake
-brew install git
+brew install cmake git
 brew install qt@5
 brew link qt@5 --force
 brew install opencascade
