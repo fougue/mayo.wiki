@@ -42,7 +42,7 @@ pacman -Sy assimp  # Optional
 ````
 git clone https://github.com/fougue/mayo.git
 mkdir build-mayo && cd build-mayo
-cmake .. -DMayo_BuildPluginAssimp=ON
+cmake ../mayo -DMayo_BuildPluginAssimp=ON
 cmake --build . --config Release
 ./mayo
 ````
