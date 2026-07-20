@@ -1,6 +1,6 @@
 # DXF
 Long name of this format is _Drawing Exchange Format_.<br>
-Acceptable file suffix: `*.dxf`Reading files of this format is provided by class `Mayo::IO::DxfReader`
+Acceptable file suffix: `*.dxf`<br>Reading files of this format is provided by class `Mayo::IO::DxfReader`
 ## Import annotations
 | Key | Type | Default value |
 | --- | ---- |:-------------:|
@@ -21,7 +21,7 @@ Group all objects within a layer into a single compound shape<br>
 Name of the font to be used when creating shape for text objects<br>
 # STEP
 Long name of this format is _STEP(ISO 10303)_.<br>
-Acceptable file suffix: `*.step`, `*.stp`Reading files of this format is provided by class `Mayo::IO::OccStepReader`
+Acceptable file suffix: `*.step`, `*.stp`<br>Reading files of this format is provided by class `Mayo::IO::OccStepReader`
 ## Product Context
 | Key | Type | Default value |
 | --- | ---- |:-------------:|
@@ -111,7 +111,7 @@ List of enumerated values:
 
 # IGES
 Long name of this format is _IGES(ASME Y14.26M)_.<br>
-Acceptable file suffix: `*.iges`, `*.igs`Reading files of this format is provided by class `Mayo::IO::OccIgesReader`
+Acceptable file suffix: `*.iges`, `*.igs`<br>Reading files of this format is provided by class `Mayo::IO::OccIgesReader`
 ## BSpline Continuity
 | Key | Type | Default value |
 | --- | ---- |:-------------:|
@@ -158,7 +158,7 @@ Read failed entities<br>
 _No description_<br>
 # GLTF
 Long name of this format is _glTF(GL Transmission Format)_.<br>
-Acceptable file suffix: `*.gltf`, `*.glb`Reading files of this format is provided by class `Mayo::IO::OccGltfReader`
+Acceptable file suffix: `*.gltf`, `*.glb`<br>Reading files of this format is provided by class `Mayo::IO::OccGltfReader`
 ## Root Prefix
 | Key | Type | Default value |
 | --- | ---- |:-------------:|
@@ -209,7 +209,7 @@ Ignore nodes without geometry(`Yes` by default)<br>
 Use mesh name in case if node name is empty(`Yes` by default)<br>
 # OBJ
 Long name of this format is _Wavefront OBJ_.<br>
-Acceptable file suffix: `*.obj`Reading files of this format is provided by class `Mayo::IO::OccObjReader`
+Acceptable file suffix: `*.obj`<br>Reading files of this format is provided by class `Mayo::IO::OccObjReader`
 ## Root Prefix
 | Key | Type | Default value |
 | --- | ---- |:-------------:|
@@ -254,7 +254,7 @@ List of enumerated values:
 Single precision flag for reading vertex data(coordinates)<br>
 # VRML
 Long name of this format is _VRML(ISO/CEI 14772-2)_.<br>
-Acceptable file suffix: `*.wrl`, `*.wrz`, `*.vrml`Reading files of this format is provided by class `Mayo::IO::OccVrmlReader`
+Acceptable file suffix: `*.wrl`, `*.wrz`, `*.vrml`<br>Reading files of this format is provided by class `Mayo::IO::OccVrmlReader`
 ## Root Prefix
 | Key | Type | Default value |
 | --- | ---- |:-------------:|
