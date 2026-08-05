@@ -7,7 +7,7 @@ The following tools are required:
 The following libraries are required:
 * Qt &#8805; 5.14  
 Note: Qt5 and Qt6 are both supported
-* [OpenCascade](https://repology.org/project/opencascade-occt/versions) &#8805; 7.3.0  
+* [OpenCascade](https://repology.org/project/opencascade-occt/versions) &#8805; 7.4.0  
 
 The following libraries are optional:
 * Assimp &#8805; 5.0  
