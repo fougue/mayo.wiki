@@ -2,7 +2,7 @@
 ----------|-----------|----------|------------------------------
 STEP      |  &#10004; | &#10004; | AP203, 214, 242(some parts)
 IGES      |  &#10004; | &#10004; | v5.3
-BREP      |  &#10004; | &#10004; | OpenCascade native format
+BREP      |  &#10004; | &#10004; | OpenCascade native format<br>ASCII/binary
 DXF       |  &#10004; | &#10060; |
 OBJ       |  &#10004; | &#10004; | Export requires OpenCascade &#8805; v7.6.0
 glTF      |  &#10004; | &#10004; | Supports 1.0, 2.0 and GLB<br>Export requires OpenCascade &#8805; v7.5.0
