@@ -4,8 +4,8 @@ STEP      |  &#10004; | &#10004; | AP203, 214, 242(some parts)
 IGES      |  &#10004; | &#10004; | v5.3
 BREP      |  &#10004; | &#10004; | OpenCascade native format
 DXF       |  &#10004; | &#10060; |
-OBJ       |  &#10004; | &#10004; | Import requires OpenCascade &#8805; v7.4.0<br>Export requires OpenCascade &#8805; v7.6.0
-glTF      |  &#10004; | &#10004; | Supports 1.0, 2.0 and GLB<br>Import requires OpenCascade &#8805; v7.4.0<br>Export requires OpenCascade &#8805; v7.5.0
+OBJ       |  &#10004; | &#10004; | Export requires OpenCascade &#8805; v7.6.0
+glTF      |  &#10004; | &#10004; | Supports 1.0, 2.0 and GLB<br>Export requires OpenCascade &#8805; v7.5.0
 VRML      |  &#10004; | &#10004; | v2.0 UTF8<br>Import requires OpenCascade &#8805; v7.7.0
 STL       |  &#10004; | &#10004; | ASCII/binary
 PLY       |  &#10004; | &#10004; | ASCII/binary(little and big endian)<br>Colors supported<br>Point clouds supported
