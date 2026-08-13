@@ -19,4 +19,4 @@ X3D       |  &#10004; | &#10060; | Requires Assimp library
 X(DirectX)|  &#10004; | &#10060; | Animations not supported<br>Requires Assimp library
 Image     |  &#10060; | &#10004; | PNG, JPEG, BMP, GIF, ...<br>See export [options](https://github.com/fougue/mayo/wiki/Export-parameters-by-CAD-format#image)
 
-Mayo provides precise control over [import](https://github.com/fougue/mayo/wiki/Import-parameters-by-CAD-format-%5Bv0.10.0%5D) and [export](https://github.com/fougue/mayo/wiki/Export-parameters-by-CAD-format-%5Bv0.10.0%5D) with many parameters per format.
+Mayo provides precise control over [import](https://github.com/fougue/mayo/wiki/Import-parameters-%5Bv0.10.0%5D) and [export](https://github.com/fougue/mayo/wiki/Export-parameters-%5Bv0.10.0%5D) with many parameters per format.
